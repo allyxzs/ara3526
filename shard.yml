@@ -1,0 +1,10 @@
+name: ara3526
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Composition & Framing Light Calculator — works the light for composition frames: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3526, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3526:
+    main: src/main.cr
